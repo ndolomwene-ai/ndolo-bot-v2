@@ -1,15 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NDOLO BOT</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NDOLO BOT</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+<div class="container">
 
 <h1>🤖 NDOLO BOT</h1>
 
-<p>Building from scratch...</p>
+<input id="token" type="password" placeholder="Enter Deriv API Token">
+
+<button id="connectBtn">
+Connect
+</button>
+
+<div class="card">
+<div class="label">Status</div>
+<div id="status" class="value">
+Disconnected
+</div>
+</div>
+
+<div class="card">
+<div class="label">Balance</div>
+<div id="balance" class="value">
+--
+</div>
+</div>
+
+<div class="card">
+<div class="label">Volatility 75 Price</div>
+<div id="price" class="value">
+Waiting...
+</div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
